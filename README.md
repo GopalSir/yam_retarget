@@ -1,1 +1,23 @@
-# yam_retarget
+# YAM bimanual demos → UR10e (MuJoCo)
+
+The YAM task `transfer_filtered` ("Transfer the egg from the pan into the bowl", episode 0) retargeted to a UR10e with a Robotiq 2F-85 gripper. The arm runs under its own position servos, and the egg is simulated with real physics.
+
+VIDEO_HERE
+
+*Left: real YAM demo. Right: UR10e in simulation, same episode, frame-synced.*
+
+## Results (episode 0)
+- Tool-tip tracking error 1.2 mm RMS (3.6 mm max). Joint torques at most 50% of UR10e limits.
+- The egg leaves the pan at 34 s and ends in the dish. No unexpected collisions.
+
+## Run (Colab)
+```
+!python kin_check.py      # retarget the demo + IK for the UR10e
+!python ur_ctrl.py        # controller-driven simulation + video (GPU render)
+!python train_policy.py   # stretch: train a policy on the YAM demos (GPU)
+```
+
+## Stretch: in progress
+`train_policy.py` trains an ACT-style policy on the YAM demos and exports its actions to the same UR10e pipeline. The full training run is under way; results will be added here.
+
+Full report: [report.md](report.md)
