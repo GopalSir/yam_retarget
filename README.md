@@ -21,10 +21,10 @@ Then:
 ```
 !python kin_check.py                   # retarget the demo + IK for the UR10e (downloads the dataset)
 !MUJOCO_GL=egl python ur_ctrl.py       # controller-driven simulation + video (GPU render)
-!python train_policy.py                # stretch: train a policy on the YAM demos (GPU runtime)
+!python train_policy.py                # Work in Progress. Not yet uploaded
 ```
 
 ## Stretch: in progress
 `train_policy.py` trains an ACT-style policy on the YAM demos and exports its actions to the same UR10e pipeline. The full training run is under way; results will be added here.
 
-Full report: [report.md](report.md)
+Full report: [YAM to UR10e Retargeting Report.pdf](YAM to UR10e Retargeting Report.pdf)
