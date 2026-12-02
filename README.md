@@ -11,10 +11,17 @@ VIDEO_HERE
 - The egg leaves the pan at 34 s and ends in the dish. No unexpected collisions.
 
 ## Run (Colab)
+Setup (once):
 ```
-!python kin_check.py      # retarget the demo + IK for the UR10e
-!python ur_ctrl.py        # controller-driven simulation + video (GPU render)
-!python train_policy.py   # stretch: train a policy on the YAM demos (GPU)
+!pip install -q huggingface_hub pyarrow pandas numpy scipy mujoco mediapy
+!git clone --depth 1 --filter=blob:none --sparse https://github.com/google-deepmind/mujoco_menagerie.git /content/menagerie
+!cd /content/menagerie && git sparse-checkout set universal_robots_ur10e robotiq_2f85
+```
+Then:
+```
+!python kin_check.py                   # retarget the demo + IK for the UR10e (downloads the dataset)
+!MUJOCO_GL=egl python ur_ctrl.py       # controller-driven simulation + video (GPU render)
+!python train_policy.py                # stretch: train a policy on the YAM demos (GPU runtime)
 ```
 
 ## Stretch: in progress
