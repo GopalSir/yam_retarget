@@ -2,7 +2,11 @@
 
 The YAM task `transfer_filtered` ("Transfer the egg from the pan into the bowl", episode 0) retargeted to a UR10e with a Robotiq 2F-85 gripper. The arm runs under its own position servos, and the egg is simulated with real physics.
 
-VIDEO_HERE
+
+
+https://github.com/user-attachments/assets/21ab5c17-aac6-4df9-b267-2373c4f209d3
+
+
 
 *Left: real YAM demo. Right: UR10e in simulation, same episode, frame-synced.*
 
@@ -27,4 +31,4 @@ Then:
 ## Stretch: in progress
 `train_policy.py` trains an ACT-style policy on the YAM demos and exports its actions to the same UR10e pipeline. The full training run is under way; results will be added here.
 
-Full report: [YAM to UR10e Retargeting Report.pdf](YAM to UR10e Retargeting Report.pdf)
+Full report: YAM to UR10e Retargeting Report.pdf
