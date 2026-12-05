@@ -10,6 +10,17 @@ https://github.com/user-attachments/assets/21ab5c17-aac6-4df9-b267-2373c4f209d3
 
 *Left: real YAM demo. Right: UR10e in simulation, same episode, frame-synced.*
 
+
+
+
+https://github.com/user-attachments/assets/a6c52a21-8857-4c58-a7f8-eba7811f8976
+
+*Simulated UR10 driven by the trained policy on test episode 90 (a demo it never saw during training). *
+
+
+
+
+
 ## Results (episode 0)
 - Tool-tip tracking error 1.2 mm RMS (3.6 mm max). Joint torques at most 50% of UR10e limits.
 - The egg leaves the pan at 34 s and ends in the dish. No unexpected collisions.
