@@ -25,7 +25,7 @@ Then:
 ```
 !python kin_check.py                   # retarget the demo + IK for the UR10e (downloads the dataset)
 !MUJOCO_GL=egl python ur_ctrl.py       # controller-driven simulation + video (GPU render)
-!python train_policy.py                # Work in Progress. Not yet uploaded
+# Policy: open yam_smolvla_colab_2.ipynb in Colab with a GPU and click Run all (trains the policy, then runs the UR10 with it)
 ```
 
 ## Stretch: in progress
